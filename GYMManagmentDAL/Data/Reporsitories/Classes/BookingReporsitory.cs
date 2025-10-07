@@ -41,8 +41,7 @@ namespace GYMManagmentDAL.Data.Reporsitories.Classes
 
         public IEnumerable<Booking> getBookings()=> _context.Bookings.ToList();
 
-     
-
+    
         public int updateBooking(Booking booking)
         {
            
