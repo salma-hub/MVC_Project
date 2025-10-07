@@ -1,0 +1,16 @@
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\bin\Debug\net9.0\GYMManagmentBLL.deps.json
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\bin\Debug\net9.0\GYMManagmentBLL.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\bin\Debug\net9.0\GYMManagmentBLL.pdb
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\bin\Debug\net9.0\GYMManagmentDAL.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\bin\Debug\net9.0\GYMManagmentDAL.pdb
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.csproj.AssemblyReference.cache
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.AssemblyInfoInputs.cache
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.AssemblyInfo.cs
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.csproj.CoreCompileInputs.cache
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.sourcelink.json
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManag.7DB58CCB.Up2Date
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\refint\GYMManagmentBLL.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\GYMManagmentBLL.pdb
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentBLL\obj\Debug\net9.0\ref\GYMManagmentBLL.dll

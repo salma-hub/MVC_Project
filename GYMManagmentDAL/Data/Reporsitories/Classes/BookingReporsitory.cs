@@ -33,7 +33,6 @@ namespace GYMManagmentDAL.Data.Reporsitories.Classes
                 return _context.SaveChanges();
             }
             return 0;
-
         }
 
         public Booking? getById(int Id)=> _context.Bookings.Find(Id);
