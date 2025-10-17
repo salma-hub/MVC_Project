@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GYMManagmentPL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e33f4b590d5c0bb12e417ea8937d4bc087b705c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fbe998c182d8cbd17837714bac5b98b24cda2b0a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GYMManagmentPL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GYMManagmentPL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

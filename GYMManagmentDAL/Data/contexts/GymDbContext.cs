@@ -7,11 +7,12 @@ using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace GYMManagmentDAL.Data
+namespace GYMManagmentDAL.Data.contexts
 {
     public class GymDbContext:DbContext
     {
-        public GymDbContext(DbContextOptions<DbContext> options):base(options) { }
+        public GymDbContext(DbContextOptions<GymDbContext> options) : base(options) { }
+
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -25,6 +26,7 @@ namespace GYMManagmentDAL.Data
         public DbSet<Plan> Plans { get; set; }
         public DbSet<Category> Categories { get; set; }
         public DbSet<Booking> Bookings { get; set; }
+        public DbSet<HealthRecord> HealthRecords { get; set; }
         public DbSet<MemberShip> MemberShips { get; set; }
 
 

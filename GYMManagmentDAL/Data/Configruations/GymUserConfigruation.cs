@@ -10,9 +10,9 @@ using System.Threading.Tasks;
 
 namespace GYMManagmentDAL.Data.Configruations
 {
-    public class GYMUserConfigruation : IEntityTypeConfiguration<GymUser>
+    public class GYMUserConfigruation<T>: IEntityTypeConfiguration<T> where T : GymUser
     {
-        public void Configure(EntityTypeBuilder<GymUser> builder)
+        public void Configure(EntityTypeBuilder<T> builder)
         {
            builder.Property(x=>x.Name).HasColumnType("varchar").HasMaxLength(50);
             builder.Property(x => x.Email).HasColumnType("varchar").HasMaxLength(100);

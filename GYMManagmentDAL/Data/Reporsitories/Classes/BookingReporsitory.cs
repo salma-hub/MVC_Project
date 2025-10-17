@@ -1,4 +1,5 @@
-﻿using GYMManagmentDAL.Data.Reporsitories.Interfaces;
+﻿using GYMManagmentDAL.Data.contexts;
+using GYMManagmentDAL.Data.Reporsitories.Interfaces;
 using GYMManagmentDAL.Entity;
 using Microsoft.EntityFrameworkCore;
 using System;
@@ -9,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace GYMManagmentDAL.Data.Reporsitories.Classes
 {
-    internal class BookingReporsitory : IBookingReporsitory
+    public class BookingReporsitory : IBookingReporsitory
     {
        private readonly GymDbContext _context;
         public BookingReporsitory(GymDbContext dbContext) {

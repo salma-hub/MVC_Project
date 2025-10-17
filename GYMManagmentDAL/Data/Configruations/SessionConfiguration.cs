@@ -20,7 +20,7 @@ namespace GYMManagmentDAL.Data.Configruations
 
             builder.ToTable(x =>
             {
-                x.HasCheckConstraint("Session_CapcityCheck", "capCapacity  between  and 25");
+                x.HasCheckConstraint("Session_CapcityCheck", "Capacity  between 1  and 25");
                 x.HasCheckConstraint("Session_EndDate", "EndDate>StartDate");
 
             });

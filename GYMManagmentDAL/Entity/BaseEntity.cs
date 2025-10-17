@@ -9,7 +9,7 @@ namespace GYMManagmentDAL.Entity
     public abstract class BaseEntity
     {
         public int Id { get; set; }
-        public DateTime createdAt { get; set; }
+        public DateTime createdAt { get; set; }= DateTime.Now;
         public DateTime? updatedAt { get; set; }
     }
 }

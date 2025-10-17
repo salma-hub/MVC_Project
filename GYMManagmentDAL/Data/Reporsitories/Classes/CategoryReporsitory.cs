@@ -1,4 +1,5 @@
-﻿using GYMManagmentDAL.Data.Reporsitories.Interfaces;
+﻿using GYMManagmentDAL.Data.contexts;
+using GYMManagmentDAL.Data.Reporsitories.Interfaces;
 using GYMManagmentDAL.Entity;
 using Microsoft.EntityFrameworkCore;
 using System;

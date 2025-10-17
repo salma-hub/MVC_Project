@@ -18,8 +18,10 @@ namespace GYMManagmentDAL.Data.Configruations
             builder.Property(x => x.Price).HasColumnType("decimal").HasPrecision(10,2);
             builder.ToTable(x =>
             {
-                x.HasCheckConstraint("Plan_DurationCheck", "DurationDays between 1 and 365'");
-              });
+                x.HasCheckConstraint("Plan_DurationCheck", "DurationDays between 1 and 365");
+               
+
+            });
                 
                
             }

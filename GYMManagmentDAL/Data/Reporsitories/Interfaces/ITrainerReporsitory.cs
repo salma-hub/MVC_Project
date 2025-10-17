@@ -9,12 +9,7 @@ namespace GYMManagmentDAL.Data.Reporsitories.Interfaces
 {
     public interface ITrainerReporsitory
     {
-        Trainer? getById(int Id);
-
-        IEnumerable<Trainer> getTrainers();
-        int addTrainer(Trainer trainer);
-        int updateTrainer(Trainer trainer);
-        int deleteTrainer(int Id);
+      
 
     }
 }

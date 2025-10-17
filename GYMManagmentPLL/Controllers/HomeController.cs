@@ -1,3 +1,5 @@
+
+using GYMManagmentBLL.Services.Interfaces;
 using GYMManagmentPLL.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
@@ -8,17 +10,23 @@ namespace GYMManagmentPLL.Controllers
     {
         private readonly ILogger<HomeController> _logger;
 
-        public HomeController(ILogger<HomeController> logger)
+       
+        private readonly IAnaylticsService _analyticsSerivce;
+        public HomeController(IAnaylticsService analyticsService)
         {
-            _logger = logger;
+            _analyticsSerivce = analyticsService;
         }
-
         public IActionResult Index()
         {
-            return View();
+            var data = _analyticsSerivce.GetAnalytics();  
+            return View(data);
         }
 
         public IActionResult Privacy()
+        {
+            return View();
+        }
+        public IActionResult Info()
         {
             return View();
         }

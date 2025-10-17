@@ -9,11 +9,12 @@ using System.Threading.Tasks;
 
 namespace GYMManagmentDAL.Data.Configruations
 {
-    public class TrainerConfiguration : IEntityTypeConfiguration<Trainer>
+    public class TrainerConfiguration : GYMUserConfigruation<Trainer>, IEntityTypeConfiguration<Trainer>
     {
         void IEntityTypeConfiguration<Trainer>.Configure(EntityTypeBuilder<Trainer> builder)
         {
             builder.Property(x => x.createdAt).HasColumnName("HireDate").HasDefaultValueSql("GETDATE()");
+            base.Configure(builder);
         }
     }
 }

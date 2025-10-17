@@ -186,7 +186,6 @@ D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compresse
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\xnk2uemyd5-nvvlpmu67g.gz
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\ursfsfayu7-s35ty4nyc5.gz
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\zpdv4rrdlk-pj5nd1wqec.gz
-D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\aoudhi2ypt-46ein0sx1k.gz
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\pfpee6w3u4-v0zj4ognzu.gz
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\n4tchg8tle-37tfw0ft22.gz
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\26s2znp5d0-hrwsygsryq.gz
@@ -232,3 +231,9 @@ D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\refint\GY
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\GYMManagmentPL.pdb
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\GYMManagmentPL.genruntimeconfig.cache
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\ref\GYMManagmentPL.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\bin\Debug\net9.0\AutoMapper.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\qt90h2fcfr-cs177f8mgi.gz
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\f6yomiuaeo-hby4qdiqxa.gz
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\yvsei4qyrr-gb0yk4ixgm.gz
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\obj\Debug\net9.0\compressed\aoudhi2ypt-2uipvg2uh0.gz

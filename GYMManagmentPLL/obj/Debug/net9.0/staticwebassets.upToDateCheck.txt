@@ -23,6 +23,7 @@ D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\jquery-validation\dist\additional-methods.js
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\Files\plans.json
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
@@ -47,6 +48,7 @@ D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\jquery-validation\dist\jquery.validate.js
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\Files\categories.json
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
@@ -57,11 +59,15 @@ D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\favicon.ico
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\jquery\dist\jquery.min.js
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\css\style.css
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\jquery-validation\LICENSE.md
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
 D:\C#\MVC\MVC Project\GYMManagmentDAL\GYMManagmentPLL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
 wwwroot\css\site.css
+wwwroot\css\style.css
 wwwroot\favicon.ico
+wwwroot\Files\categories.json
+wwwroot\Files\plans.json
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap.css
 wwwroot\lib\bootstrap\dist\css\bootstrap.css.map

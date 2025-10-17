@@ -7,13 +7,10 @@ using System.Threading.Tasks;
 
 namespace GYMManagmentDAL.Data.Reporsitories.Interfaces
 {
-    public interface ISessionReporsitory
+    public interface ISessionReporsitory:IGenerciReporsitory<Session>
     {
-        Session? getById(int Id);
-
-        IEnumerable<Session> getSessions();
-        int addSession(Session session);
-        int deleteSession(int Id);
-        int updateSession(Session session);
+      IEnumerable<Session> GetAllSessionsWithTrainerAndCategroies();
+        int GetCountOfBookedSlote(int sessionId);
+        Session  GetSessionWithTrainerAndCategroies(int sessionId);
     }
 }

@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D69756B-C284-46B7-A514-50E83BB7C2D9}|GYMManagmentPLL\\GYMManagmentPL.csproj|d:\\c#\\mvc\\mvc project\\gymmanagmentdal\\gymmanagmentpll\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D69756B-C284-46B7-A514-50E83BB7C2D9}|GYMManagmentPLL\\GYMManagmentPL.csproj|solutionrelative:gymmanagmentpll\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D69756B-C284-46B7-A514-50E83BB7C2D9}|GYMManagmentPLL\\GYMManagmentPL.csproj|d:\\c#\\mvc\\mvc project\\gymmanagmentdal\\gymmanagmentpll\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D69756B-C284-46B7-A514-50E83BB7C2D9}|GYMManagmentPLL\\GYMManagmentPL.csproj|solutionrelative:gymmanagmentpll\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D69756B-C284-46B7-A514-50E83BB7C2D9}|GYMManagmentPLL\\GYMManagmentPL.csproj|d:\\c#\\mvc\\mvc project\\gymmanagmentdal\\gymmanagmentpll\\gymmanagmentpl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D69756B-C284-46B7-A514-50E83BB7C2D9}|GYMManagmentPLL\\GYMManagmentPL.csproj|solutionrelative:gymmanagmentpll\\gymmanagmentpl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,12 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 1395,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
@@ -29,11 +38,50 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\GYMManagmentPLL\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GYMManagmentPLL\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\GYMManagmentPLL\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GYMManagmentPLL\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAuwIUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T10:44:30.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\GYMManagmentPLL\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GYMManagmentPLL\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\GYMManagmentPLL\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GYMManagmentPLL\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T10:42:15.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GYMManagmentPL",
+              "DocumentMoniker": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\GYMManagmentPLL\\GYMManagmentPL.csproj",
+              "RelativeDocumentMoniker": "GYMManagmentPLL\\GYMManagmentPL.csproj",
+              "ToolTip": "D:\\C#\\MVC\\MVC Project\\GYMManagmentDAL\\GYMManagmentPLL\\GYMManagmentPL.csproj",
+              "RelativeToolTip": "GYMManagmentPLL\\GYMManagmentPL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T10:41:22.774Z",
+              "EditorCaption": ""
             }
           ]
         },
